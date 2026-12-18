@@ -1,0 +1,49 @@
+#include<stdio.h>
+#include<stdlib.h>
+#include<stdbool.h>
+
+
+ bool CheckPrime(int iNo)
+{
+    int iCnt = 0;
+    int iSum = 0;
+    for(iCnt = 1;iCnt <=iNo/2;iCnt++)
+    {
+        if((iNo % iCnt)==0)
+        iSum = iSum + iCnt;
+    }
+    if(iSum == 1)
+    {
+        return true;
+    }
+    else{
+
+        return false;
+    }
+
+}
+
+
+int main(void)
+{
+ int iValue = 0;
+ bool Bret = 0;
+
+ printf("Enetr a number:\n");
+ scanf("%d",&iValue);
+ 
+ Bret = CheckPrime(iValue);
+ if(Bret ==true)
+ {
+    printf("It is prime number");
+ }
+ else
+ {
+    printf("It is not prime number");
+ }
+
+
+
+
+    return EXIT_SUCCESS;
+}
